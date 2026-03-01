@@ -258,7 +258,7 @@ Proyek ini dilisensikan di bawah Lisensi MIT - lihat file LICENSE untuk detail.
 
 ## 👨‍💻 Penulis
 
-Dibuat oleh Profesional Cybersecurity  
+Dibuat oleh Athala Angwyn Renaldi
 **Untuk tujuan pendidikan dan pengujian keamanan resmi**
 
 ---
